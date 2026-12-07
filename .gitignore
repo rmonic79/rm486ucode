@@ -1,0 +1,16 @@
+# rm486ucode: the image, the two entry tables and the documents go in.
+# NEVER commit third-party material: the reference microcode and its decoder
+# tables.
+
+ucode.hex
+ucode.mif
+ucode_base.hex
+pla_entry_rom.hex
+pla_group_entry.hex
+reference/
+
+# ---- misc ----
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
